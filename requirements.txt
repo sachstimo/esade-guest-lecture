@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+skl2onnx
+onnx
+packaging
+ipykernel
+requests
+python-dotenv

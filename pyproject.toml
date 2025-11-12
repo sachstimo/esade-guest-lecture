@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esade_lecture"
+version = "1"
+description = ""
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "skl2onnx",
+    "onnx",
+    "packaging",
+    "ipykernel",
+    "requests",
+    "python-dotenv"
+]
